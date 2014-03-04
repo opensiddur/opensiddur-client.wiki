@@ -1,0 +1,106 @@
+Textual contributions are entered and edited in an XML editor available through the Open Siddur user interface. To access the editor, click on the "texts" button in the header. At the top of the screen you will find a list of existing textual contributions organized by title. (You will provide the title of your document in the XML file.) Below the list, you will find a window containing a template to be used for entering and marking up text. `??` indicates that you must fill in information.
+
+The editor will autocomplete closing XML tags. For example, if you have the opening tag `<tei:seg>`, when you begin the typing the closing tag `<\`, the editor will complete the tag as follows: `<\tei:seg>.`
+
+The remaining sections of this documentation explain how to mark up text in the JLPTEI format. For background on this format, see [Introduction to JLPTEI].
+
+**Note: You will not be able to save your document until it constitutes a valid XML document. This will involve entering the language of the document, the main title, and the language of the main title. See [The TEI Header].**
+
+###The tei:TEI Element: 
+
+Every JLPTEI file that contains content (as opposed to metadata alone) follows the same basic format: a header, which contains metadata about the file and its source, followed by the content. The file is enclosed in the `tei:TEI` root element.
+
+The root element looks like this:
+
+The namespaces `tei` and `j` are defined in the template. You do not have to alter anything in the code.
+
+The `xml:lang` parameter defines the primary language of the document using the abbreviations in the ISO 639 language code list [link]. The most common languages used in Open Siddur texts are abbreviated as follows:
+
+en = English
+he = Hebrew
+arc = Aramaic
+
+
+###The TEI Header:
+
+The TEI header (`tei:teiHeader`) contains all of the document's metadata. Enclosed within the header are the **file description** (`tei:fileDesc`) and the **revision description** (`tei:revisionDesc`).
+
+#### File Description:
+
+The **file description** contains a **title statement** (`tei:titleStmt`), a **publication statement** (`tei:publicationStmt`), and a **source description** (`tei:sourceDesc`).
+
+##### Title Statement:
+
+The title statement includes information about the document's title and may also include a **responsibility statement** (`tei:respStmt`), which is used to assign credit for work on the document.
+
+Every document must have a **main title** (`tei:title type="main"`). This is the title that will appear in the list of texts on the Open Siddur site. 
+
+The `xml:lang` parameter defines the language *of the title.* You must provide the language using an abbreviation from the [ISO 639 language code list](link). 
+
+**You will not be able to save your document until you enter the main title and the language of the main title.** We recommend saving the document as soon as it constitutes valid XML.
+
+
+In addition to the main title, there are two optional title types: **alternative title** (`tei:title type="alt"`), used for alternative forms of the title such as translations, and **subtitle** (`tei:title type="sub"`):
+
+The following example is a title statement for a book with a main title in English, an alternative title in Hebrew, and no subtitle:
+
+[screenshot]
+
+Works may have multiple alternative titles. Generally, there will be at most one subtitle. For works with more than one subtitle, we recommend using one `tei:title` element and separating the subtitles with a semicolon.
+
+##### Responsibility Statement
+
+The **responsibility statement** is optional. It is used to assign credit for work (such as transcription, editing, or proofreading) done by someone other than you. 
+
+The responsibility key `"trc"` indicates a transcriber. Some common responsibility keys are:
+
+<dl>
+<dt>aut<dt>
+<dd>Author</dd>
+<dt>ann</dt>
+<dd>Annotator</dd>
+<dt>ctb</dt>
+<dd>Contributor</dd>
+<dt>cre</dt>
+<dd>Creator</dd>
+<dt>edt</dt>
+<dd>Editor</dd>
+<dt>fac</dt>
+<dd>Facsimilist</dd>
+<dt>fnd</dt>
+<dd>Funder</dd>
+<dt>mrk</dt>
+<dd>Markup editor</dd>
+<dt>oth</dt>
+<dd>Other</dd>
+<dt>pfr</dt>
+<dd>Proofreader</dd>
+<dt>trc</dt>
+<dd>Transcriber</dd>
+</dl>
+
+For a more comprehensive list of responsibility keys, see the [Marc Code List for Relators](http://www.loc.gov/marc/relators/relacode.html).
+
+***To do: Continue editing from here***
+
+#### Publication Statement
+
+#####Distributor
+This refers to the distributor of the final version of the text, which will nearly always be the Open Siddur Project.
+
+##### Source Description
+
+Template:
+`<tei:link type="bibl" target="#stream /data/sources/Born%20Digital"/>`
+Replace `/data/sources/Born%20Digital` with the bibliography source, found in the right drop-down menu.
+
+####Revision Description
+You can change the top commit log entry (the rest is your history). You can make a comment about what you did, such as "added structure," "work in progress," etc.
+
+###Tei:text
+
+This is the text stream. There is no structure yet.
+Stream text must have content to be valid XML.
+
+A segment should be a logical unit of text, usually 1-6 words.
+
