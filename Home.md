@@ -1,1 +1,3 @@
-Welcome to the opensiddur-client wiki!
+[About JLPTEI](About JLPTEI)
+
+[Creating a Profile](Creating a Profile)
