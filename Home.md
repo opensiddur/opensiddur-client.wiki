@@ -1,1 +1,1 @@
-Welcome to the opensiddur-client wiki!
+[About JLPTEI](About JLPTEI)
