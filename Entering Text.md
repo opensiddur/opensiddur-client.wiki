@@ -125,6 +125,14 @@ This refers to the distributor of the final version of the text, which will near
 #####License
 
 #### Source Description
+The source description contains the bibliographic information for the source. In the template, this will appear as follows:
+```xml
+<tei:sourceDesc>
+<tei:link type="bibl" target="#stream /data/sources/Born%20Digital"/>
+</tei:sourceDesc>
+```
+
+Highlight `/data/sources/Born%20Digital` and replace it with the actual bibliography source by clicking on the `Links` helper tab, selecting `Source` from the drop-down menu, and then selecting the source of your text. 
 
 Template:
 `<tei:link type="bibl" target="#stream /data/sources/Born%20Digital"/>`
