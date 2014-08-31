@@ -148,7 +148,16 @@ The `tei:text` element contains the text itself. The text must be broken into lo
 2. Lord our God,
 3. King of the universe
 
-Each segment is enclosed in a `tei:seg` element and must have a valid `xml:id` attribute with a value that is unique within the document. Individual words and punctuation marks will be enclosed in `tei:w` and `tei:pc` elements, respectively, and these must also have valid `xml:id` attributes with unique values. For example, a segment might look like this:
+Each segment is enclosed in a `tei:seg` element. Using the example above:
+```xml
+<tei:seg>Blessed are You,</tei:seg>
+<tei:seg>Lord our God,</tei:seg>
+<tei:seg>King of the universe</tei:seg>
+```
+Ex
+
+
+and must have a valid `xml:id` attribute with a value that is unique within the document. Individual words and punctuation marks will be enclosed in `tei:w` and `tei:pc` elements, respectively, and these must also have valid `xml:id` attributes with unique values. For example, a segment might look like this:
 
 ```xml
 <tei:seg xml:id="seg1_w2ab1b5b1b3">
