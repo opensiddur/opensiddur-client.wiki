@@ -12,7 +12,9 @@ Every JLPTEI file that contains content (as opposed to metadata alone) follows t
 
 The root element looks like this:
 
-`<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/1.0" xml:lang="en">`
+```xml
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/1.0" xml:lang="en">
+```
 
 The namespaces `tei` and `j` are defined in the template. You do not have to alter anything in the code.
 
@@ -46,9 +48,11 @@ In addition to the main title, there are two optional title types: **alternative
 
 The following example is a title statement for a book with a main title in English, an alternative title in Hebrew, and no subtitle:
 
-`<tei:titleStmt>
+```xml
+<tei:titleStmt>
                 <tei:title type="main" xml:lang="en">The Standard Prayer Book</tei:title>
-                <tei:title type="alt" xml:lang="he">סדר תפלות כל השנה</tei:title>`
+                <tei:title type="alt" xml:lang="he">סדר תפלות כל השנה</tei:title>
+```
 
 Works may have multiple alternative titles. Generally, there will be at most one subtitle. For works with more than one subtitle, we recommend using one `tei:title` element and separating the subtitles with a semicolon.
 
