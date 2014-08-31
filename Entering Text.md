@@ -50,8 +50,8 @@ The following example is a title statement for a book with a main title in Engli
 
 ```xml
 <tei:titleStmt>
-                <tei:title type="main" xml:lang="en">The Standard Prayer Book</tei:title>
-                <tei:title type="alt" xml:lang="he">סדר תפלות כל השנה</tei:title>
+<tei:title type="main" xml:lang="en">The Standard Prayer Book</tei:title>
+<tei:title type="alt" xml:lang="he">סדר תפלות כל השנה</tei:title>
 ```
 
 Works may have multiple alternative titles. Generally, there will be at most one subtitle. For works with more than one subtitle, we recommend using one `tei:title` element and separating the subtitles with a semicolon.
@@ -89,14 +89,42 @@ The responsibility key `"trc"` indicates a transcriber. Some common responsibili
 
 For a more comprehensive list of responsibility keys, see the [Marc Code List for Relators](http://www.loc.gov/marc/relators/relacode.html).
 
+Example responsibility statement:
+```xml
+<tei:respStmt>
+<tei:resp key="fac">Scanned by</tei:resp>
+<tei:name ref="/user/JohnHare">John Bruno Hare</tei:name>
+</tei:respStmt>
+```
+
+
 ***To do: Continue editing from here***
 
 #### Publication Statement
+The publication statement includes the distributor, the availability status, and the license information. 
+
+Example:
+```xml
+<tei:publicationStmt>
+<tei:distributor>
+<tei:ref target="http://opensiddur.org">Open Siddur Project</tei:ref>
+</tei:distributor>
+<tei:availability status="free">
+<tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0"/>
+</tei:availability>
+<tei:date>2014-03-03</tei:date>
+</tei:publicationStmt>
+```
+
 
 #####Distributor
 This refers to the distributor of the final version of the text, which will nearly always be the Open Siddur Project.
 
-##### Source Description
+#####Availability Status
+
+#####License
+
+#### Source Description
 
 Template:
 `<tei:link type="bibl" target="#stream /data/sources/Born%20Digital"/>`
