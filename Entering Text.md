@@ -46,7 +46,9 @@ In addition to the main title, there are two optional title types: **alternative
 
 The following example is a title statement for a book with a main title in English, an alternative title in Hebrew, and no subtitle:
 
-[screenshot]
+`<tei:titleStmt>
+                <tei:title type="main" xml:lang="en">The Standard Prayer Book</tei:title>
+                <tei:title type="alt" xml:lang="he">סדר תפלות כל השנה</tei:title>`
 
 Works may have multiple alternative titles. Generally, there will be at most one subtitle. For works with more than one subtitle, we recommend using one `tei:title` element and separating the subtitles with a semicolon.
 
