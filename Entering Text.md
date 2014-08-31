@@ -139,11 +139,24 @@ Template:
 Replace `/data/sources/Born%20Digital` with the bibliography source, found in the right drop-down menu.
 
 ####Revision Description
-You can change the top commit log entry (the rest is your history). You can make a comment about what you did, such as "added structure," "work in progress," etc.
+The revision description contains a commit log detailing the revision history of the contribution. If you choose, you can change the top commit log entry and include a comment about what you've done, such as "added structure," "work in progress," etc.
 
 ###Tei:text
+The `tei:text` element contains the text itself. The text must be broken into logical minimal segments of about 1-6 words. For example, the traditional blessing formula might be broken into the following segments:
 
-This is the text stream. There is no structure yet.
-Stream text must have content to be valid XML.
+1. Blessed are You,
+2. Lord our God,
+3. King of the universe
 
-A segment should be a logical unit of text, usually 1-6 words.
+Each segment is enclosed in a `tei:seg` element and must have a valid `xml:id` attribute with a value that is unique within the document. Individual words and punctuation marks will be enclosed in `tei:w` and `tei:pc` elements, respectively, and these must also have valid `xml:id` attributes with unique values. For example, a segment might look like this:
+
+```xml
+<tei:seg xml:id="seg1_w2ab1b5b1b3">
+<tei:w xml:id="seg1w1_w2ab1b5b1b3a">Blessed</tei:w>
+<tei:w xml:id="seg1w2_w2ab1b5b1b3b2">are</tei:w>
+<tei:w xml:id="seg1w3_w2ab1b5b1b3b4">you</tei:w>
+<tei:pc xml:id="seg1pc4_w2ab1b5b1b3b5">,</tei:pc>
+</tei:seg>
+```
+
+***You do not have to type all this or come up with the values yourself.***
