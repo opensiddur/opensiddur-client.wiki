@@ -1,6 +1,6 @@
-Textual contributions are entered and edited in an XML editor available through the Open Siddur user interface. To access the editor, click on the "texts" button in the header. At the top of the screen you will find a list of existing textual contributions organized by title. (You will provide the title of your document in the XML file.) Below the list, you will find a window containing a template to be used for entering and marking up text. `??` indicates that you must fill in information.
+Textual contributions are entered and edited in an XML editor available through the Open Siddur user interface. To access the editor, click on the "texts" button in the header. At the top of the screen you will find a list of existing textual contributions organized by title. (You will provide the title of your document in the XML file.) Below the list, you will find a window containing a template to be used for entering and marking up text. `??` indicates where information can be filled in.
 
-The editor will autocomplete closing XML tags. For example, if you have the opening tag `<tei:seg>`, when you begin the typing the closing tag `<\`, the editor will complete the tag as follows: `<\tei:seg>.`
+The editor will autocomplete closing XML tags. For example, if you have the opening tag `<tei:seg>`, when you begin typing the closing tag `</`, the editor will complete the tag as follows: `</tei:seg>.`
 
 The remaining sections of this documentation explain how to mark up text in the JLPTEI format. For background on this format, see [Introduction to JLPTEI].
 
