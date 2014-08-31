@@ -37,7 +37,7 @@ The title statement includes information about the document's title and may also
 
 Every document must have a **main title** (`tei:title type="main"`). This is the title that will appear in the list of texts on the Open Siddur site. 
 
-The `xml:lang` parameter defines the language *of the title.* You must provide the language using an abbreviation from the [ISO 639 language code list](link). 
+The `xml:lang` parameter defines the language *of the title.* You must provide the language using an abbreviation from the [ISO 639 language code list](http://www.loc.gov/standards/iso639-2/php/code_list.php). 
 
 **You will not be able to save your document until you enter the main title and the language of the main title.** We recommend saving the document as soon as it constitutes valid XML.
 
