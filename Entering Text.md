@@ -16,7 +16,7 @@ The root element looks like this:
 
 The namespaces `tei` and `j` are defined in the template. You do not have to alter anything in the code.
 
-The `xml:lang` parameter defines the primary language of the document using the abbreviations in the ISO 639 language code list [link]. The most common languages used in Open Siddur texts are abbreviated as follows:
+The `xml:lang` parameter defines the primary language of the document using the abbreviations in the [ISO 639 language code list](http://www.loc.gov/standards/iso639-2/php/code_list.php). The most common languages used in Open Siddur texts are abbreviated as follows:
 
 en = English
 he = Hebrew
