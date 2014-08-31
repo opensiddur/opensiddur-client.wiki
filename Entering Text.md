@@ -154,11 +154,9 @@ Each segment is enclosed in a `tei:seg` element. Using the example above:
 <tei:seg>Lord our God,</tei:seg>
 <tei:seg>King of the universe</tei:seg>
 ```
-Ex
+Each segment must have a valid `xml:id` attribute with a value that is unique within the document. Individual words and punctuation marks will be tagged and will also have `xml:id` attributes with unique values. ***You do not have to do the tagging or provide the attributes yourself.*** After entering the text in segments, simply go to the `XML` helper tab and select `Tag words and punctuation`, followed by `Add required xml:id attributes.` 
 
-
-and must have a valid `xml:id` attribute with a value that is unique within the document. Individual words and punctuation marks will be enclosed in `tei:w` and `tei:pc` elements, respectively, and these must also have valid `xml:id` attributes with unique values. For example, a segment might look like this:
-
+The first of the above segments will now look something like this:
 ```xml
 <tei:seg xml:id="seg1_w2ab1b5b1b3">
 <tei:w xml:id="seg1w1_w2ab1b5b1b3a">Blessed</tei:w>
