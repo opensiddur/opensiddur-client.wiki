@@ -12,6 +12,8 @@ Every JLPTEI file that contains content (as opposed to metadata alone) follows t
 
 The root element looks like this:
 
+`<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/1.0" xml:lang="en">`
+
 The namespaces `tei` and `j` are defined in the template. You do not have to alter anything in the code.
 
 The `xml:lang` parameter defines the primary language of the document using the abbreviations in the ISO 639 language code list [link]. The most common languages used in Open Siddur texts are abbreviated as follows:
@@ -103,4 +105,3 @@ This is the text stream. There is no structure yet.
 Stream text must have content to be valid XML.
 
 A segment should be a logical unit of text, usually 1-6 words.
-
