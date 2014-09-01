@@ -165,5 +165,3 @@ The first of the above segments will now look something like this:
 <tei:pc xml:id="seg1pc4_w2ab1b5b1b3b5">,</tei:pc>
 </tei:seg>
 ```
-
-***You do not have to type all this or come up with the values yourself.***
