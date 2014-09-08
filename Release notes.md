@@ -2,8 +2,13 @@ This document contains feature/versioning history for the opensiddur-client.
 
 # Future roadmap
 
-1. Make the current client less painful to use
-2. Provide a simple interface client for 
+1. Make the current client non-painful to use for a reasonably advanced person who is willing to learn some XML.
+2. Provide a simple interface client for a non-technical user to build a siddur by:
+  * setting some basic title information, 
+  * selecting which services to include and their order, 
+  * selecting a translation
+  * selecting values of conditionals (through radio buttons, check boxes or dropdowns). 
+This will require there to be data in the database for it to work!
 
 # Version history
 
