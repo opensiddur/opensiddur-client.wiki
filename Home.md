@@ -1,9 +1,8 @@
-[The Basics](The Basics)
-
-[About JLPTEI](About JLPTEI)
-
-[Creating a Profile](Creating a Profile)
-
-[Creating a Bibliography Entry](Creating a Bibliography Entry)
-
-[Entering Text](Entering Text)
+* [[Release Notes]]
+* Background information about the XML format:
+  * [[The Basics]]
+  * [[About JLPTEI]]
+* Usage documentation/tutorials:
+  * [[Creating a Profile]]
+  * [[Creating a Bibliography Entry]]
+  * [[Entering Text]]
