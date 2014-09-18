@@ -12,6 +12,10 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.0.7
+ * enhanced link-insertion helper dialogs
+ * collapsible show transcription source window 
+
 ## 0.0.6
  * support for editing annotations documents as XML
  * a "New document" dialog to help write a valid XML document from the start   
