@@ -12,6 +12,10 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.0.8
+  * Recent changes view
+  * Automatic segmentation at the press of a button
+
 ## 0.0.7
  * enhanced link-insertion helper dialogs
  * collapsible show transcription source window 
