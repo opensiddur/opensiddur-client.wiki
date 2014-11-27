@@ -12,6 +12,11 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.1.0 (develop branch, some features work, some under development)
+ * Compile button activates background compilation. New background compilation status UI.
+ * My active jobs UI
+ * Multiple bugs fixed
+
 ## 0.0.8
   * Recent changes view
   * Automatic segmentation at the press of a button
