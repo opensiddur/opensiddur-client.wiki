@@ -6,3 +6,4 @@
   * [[Creating a Profile]]
   * [[Creating a Bibliography Entry]]
   * [[Entering Text]]
+  * [[Adding an annotation]]
