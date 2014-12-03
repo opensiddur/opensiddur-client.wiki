@@ -1,4 +1,5 @@
 * [[Release Notes]]
+* [[Pre-release testing procedure]]
 * Background information about the XML format:
   * [[The Basics]]
   * [[About JLPTEI]]
