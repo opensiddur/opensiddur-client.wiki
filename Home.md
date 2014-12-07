@@ -13,6 +13,7 @@
   * [[How big should a document be?]] (or: when to divide a text into multiple documents)
   * [[Entering Text]]
     * [[Segmentation]]: what it is, and why it's important.
+  * Adding [[Concurrent hierarchies]]
   * [[Adding an annotation]]
   * [[Adding a condition]]
   * What is a [[Conditional document]] and when should they be used?
