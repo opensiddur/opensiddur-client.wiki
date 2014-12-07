@@ -1,8 +1,8 @@
-= Code =
+# Code 
 * [[Release Notes]]
 * [[Pre-release testing procedure]] (help us automate it!)
 
-= Texts =
+# Texts 
 * [[How to Enter a Text: The Short Version]] - a flowchart to show how to start entering a text (work in progress)
 * Background information about the XML format:
   * [[The Basics]]
