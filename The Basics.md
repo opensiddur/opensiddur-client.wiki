@@ -14,6 +14,6 @@ Any of these divisions, large or small, involves an element of subjectivity. Thi
 
 ###Overview of the Process
 
-Once you have chosen a unit of text to contribute, you will enter metadata about the text by creating a [profile](https://github.com/opensiddur/opensiddur-client/wiki/Creating%20a%20Profile) and a [bibliography entry](https://github.com/opensiddur/opensiddur-client/wiki/Creating%20a%20Bibliography%20Entry). The Open Siddur client provides forms for entering this information. 
+Once you have chosen a unit of text to contribute, you will enter metadata about the yourself by creating a [profile](https://github.com/opensiddur/opensiddur-client/wiki/Creating%20a%20Profile) and the text by creating a [bibliography entry](https://github.com/opensiddur/opensiddur-client/wiki/Creating%20a%20Bibliography%20Entry). The Open Siddur client provides forms for entering this information. 
 
 The text itself is entered and encoded in an XML editor, which provides a template for marking up the text. The editor also has other helpful features [link] that make the process simpler and spare the user from having to enter all the code manually.
