@@ -12,10 +12,12 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
-## 0.1.0 (develop branch, some features work, some under development)
+## 0.1.0
  * Compile button activates background compilation. New background compilation status UI.
  * My active jobs UI
  * Multiple bugs fixed
+ * Warning: external links coming into the client may have changed because a bug involving a requirement for double-encoding URLs (eg, %25D7 instead of %D7) no longer applies. This should make URLs much more readable going forward.
+ * Warning: there have been some changes to some documents' URLs in storage. It is possible that some documents will no longer save due to bad external document links. If this happens, check the *bibliographic entries* in the `tei:sourceDesc` section of the header.
 
 ## 0.0.8
   * Recent changes view
