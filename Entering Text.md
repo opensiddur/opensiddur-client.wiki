@@ -1,4 +1,13 @@
-Textual contributions are entered and edited in an XML editor available through the Open Siddur user interface. To access the editor, click on the "texts" button in the header. At the top of the screen you will find a list of existing textual contributions organized by title. (You will provide the title of your document in the XML file.) Below the list, you will find a window containing a template to be used for entering and marking up text. `??` indicates where information can be filled in.
+Textual contributions are entered and edited in an XML editor available through the Open Siddur user interface. To access the editor, click on the "texts" button in the header. 
+
+To create a new document, click on the "New" button. A dialog box will appear prompting you to enter basic information about the document. 
+* For the **primary language** enter the main language of the document. (This may differ from the primary language of the bibliography entry.) 
+* For the **document title**, enter a title that describes the document. In some cases, the *siddur* or other publication from which you are transcribing will provide a title. In other cases, you will have to create a title. The title should be brief and should identify the text clearly. 
+* You may also provide an **alternate title**. This may be done, for example, if a prayer has more than one common name, or if you wish to provide both English and Hebrew titles. This field is optional.
+* Select the **license** appropriate to the document. If the document is in the public domain, select `Creative Commons Zero 1.0.` If the work has been released under a different Creative Commons license, choose the license under which it was released. If it is your own original work, you may select the license of your choice. See http://creativecommons.org/ for more information.
+* Select the **source** of the text you are about to contribute from the list at the bottom of the window. This is a complete list of bibliography entries. You can find yours by scrolling down or by using the search window provided. If you are contributing an original work, select `An Original Work for the Open Siddur Project.`
+
+At the top of the screen you will find a list of existing textual contributions organized by title. (You will provide the title of your document in the XML file.) Below the list, you will find a window containing a template to be used for entering and marking up text. `??` indicates where information can be filled in.
 
 The editor will autocomplete closing XML tags. For example, if you have the opening tag `<tei:seg>`, when you begin typing the closing tag `</`, the editor will complete the tag as follows: `</tei:seg>.`
 
