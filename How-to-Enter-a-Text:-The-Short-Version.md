@@ -6,6 +6,7 @@
   1. Press "Open." Search for the book's title and/or authors. Does the book already have a bibliography entry?
      1. Yes: Skip to the next step
      1. No: Close the open dialog, press "New" and [enter the bibliographic information](Creating-a-Bibliography-Entry), then save the bibliographic entry.
-1. How big is the text?
-  1. It's short...
-  1. It's a whole book...
+1. How should you [divide the text into documents](How-big-should-a-document-be%3F)?
+  1. It's really a single, inseparable unit? It should be one document.
+  1. It's made up of many separable units? It should be more than one document.
+  1. It's a whole book? It should be more than one document.
