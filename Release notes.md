@@ -12,6 +12,11 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.1.1
+ * Upgraded from Twitter Bootstrap 2 to Bootstrap 3.
+ * Improved transcription viewer, works with the transcription source data supplied by server v0.8.1
+ * Dialogs to view and edit all forms of metadata that are stored in the header without editing XML, accessible from the "Metadata" menu.
+
 ## 0.1.0
  * Compile button activates background compilation. New background compilation status UI.
  * My active jobs UI
