@@ -12,6 +12,9 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.1.2
+ * First release with a simple editor. Support for metadata (though the dialogs introduced in 0.1.1), segments, and inclusions.
+
 ## 0.1.1
  * Upgraded from Twitter Bootstrap 2 to Bootstrap 3.
  * Improved transcription viewer, works with the transcription source data supplied by server v0.8.1
