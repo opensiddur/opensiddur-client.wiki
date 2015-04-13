@@ -12,6 +12,9 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.1.3
+ * Add paragraph support to the simple editor.
+
 ## 0.1.2
  * First release with a simple editor. Support for metadata (though the dialogs introduced in 0.1.1), segments, and inclusions.
 
