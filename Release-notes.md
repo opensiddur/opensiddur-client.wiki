@@ -12,6 +12,9 @@ This will require there to be data in the database for it to work!
 
 # Version history
 
+## 0.1.5
+ * Insertion and editing of annotations in the simple editor.
+
 ## 0.1.4
  * New drag and drop translation alignment tool.
  * Modularization of most of the code. Should make the code easier to maintain and test.
