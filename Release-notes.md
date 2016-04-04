@@ -11,6 +11,13 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.1.7
+ * Set conditional variable values
+ * Apply conditional expressions to texts based on those values
+ * Inline inclusions
+
+## 0.1.6
+ * Display transclusions of documents in place.
 
 ## 0.1.5
  * Insertion and editing of annotations in the simple editor.
