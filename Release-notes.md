@@ -11,6 +11,9 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.1.9
+ * Support for lists in the simple editor
+
 ## 0.1.8
  * Outline editing and execution mode
  * Set the "status" of a document with respect to a source
