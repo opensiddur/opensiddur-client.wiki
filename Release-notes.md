@@ -11,6 +11,12 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.1.11
+ * Add support for line groups and lines (poetry) in the simple editor
+
+## 0.1.10
+ * Add support for divisions with heading in the simple editor
+
 ## 0.1.9
  * Support for lists in the simple editor
 
