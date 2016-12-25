@@ -11,6 +11,11 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.1.12
+ * Add support for independent anchors
+ * Enhancements to the outline view, including "edit as text" and "compile" buttons for the outline's root document.
+ * Multiple usability/bug fixes from the 0.1.11.x series
+
 ## 0.1.11
  * Add support for line groups and lines (poetry) in the simple editor
 
