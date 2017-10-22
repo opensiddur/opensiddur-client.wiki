@@ -11,6 +11,10 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.1.13
+ * Add support for UI editing of conditional definitions
+ * KNOWN BUG #60 : Under some circumstances, conditionals and other blocks will be added then immediately disappear.
+
 ## 0.1.12
  * Add support for independent anchors
  * Enhancements to the outline view, including "edit as text" and "compile" buttons for the outline's root document.
