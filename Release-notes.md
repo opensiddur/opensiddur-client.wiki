@@ -11,6 +11,9 @@ This document contains feature/versioning history for the opensiddur-client.
 This will require there to be data in the database for it to work!
 
 # Version history
+## 0.2.0
+ * Rewrite of the existing CKEditor-AngularJS interface code to remove use of ng-ckeditor and only manually sync CKEditor to the TextService. This should fix a number of annoying syncing bugs.
+
 ## 0.1.13
  * Add support for UI editing of conditional definitions
  * KNOWN BUG #60 : Under some circumstances, conditionals and other blocks will be added then immediately disappear.
